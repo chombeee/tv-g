@@ -1,6 +1,8 @@
+
 {
-  "versionCode": 90,
-  "versionName": "3.9.0",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.0/v3.9.0.apk",
-  "changelog": "PIN untuk laman upload telefon. Mod Jimat untuk TV box RAM rendah. Warna lirik Ikut Album. 6 gaya lirik baru: Letupan Bintang, Hologram Glitch, Gempa Bass, Kilat, Phoenix, Galaksi. Notis bila app pernah crash. Lirik lebih lancar dan banyak pembaikan bug."
+    "versionCode":  91,
+    "versionName":  "3.9.1",
+    "apkUrl":  "https://github.com/chombeee/tv-g/releases/download/v3.9.1/v3.9.1.apk",
+    "changelog":  "Buka skrin lirik dan lirik keluar lebih ringan (tak sangkut). Termasuk semua dalam 3.9.0: PIN laman upload, Mod Jimat, warna lirik Ikut Album, 6 gaya lirik baru, notis crash.",
+    "sha256":  "00d9c01619d87e506b43370fdff96296c30c54afc2ec612a6f78517908eaa68c"
 }
