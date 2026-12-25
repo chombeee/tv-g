@@ -1,8 +1,7 @@
-
 {
     "versionCode": 92,
     "versionName": "3.9.2",
     "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.2/v3.9.2.apk",
     "changelog": "Banyak pembaikan: Home lebih kemas dan sama saiz di semua TV, carian lirik semak artis, waktu solat ikut zon lokasi, ayat harian BM, wallpaper dan App terkini lebih stabil, app lebih ringan.",
-    "sha256": "85edeaf7dd89d07c7e7d55acab1a55124717daf5f4b81cf72dcdb757ca45619c"
+    "sha256": "457fa5e559d3043f68d89d33adb47c9de1fe126ec435441d852c0ef03d0e710e"
 }
