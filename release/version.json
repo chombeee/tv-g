@@ -1,7 +1,8 @@
+
 {
-    "versionCode": 92,
-    "versionName": "3.9.2",
-    "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.2/v3.9.2.apk",
-    "changelog": "Banyak pembaikan: Home lebih kemas dan sama saiz di semua TV, carian lirik semak artis, waktu solat ikut zon lokasi, ayat harian BM, wallpaper dan App terkini lebih stabil, app lebih ringan.",
-    "sha256": "457fa5e559d3043f68d89d33adb47c9de1fe126ec435441d852c0ef03d0e710e"
+    "versionCode":  93,
+    "versionName":  "3.9.3",
+    "apkUrl":  "https://github.com/chombeee/tv-g/releases/download/v3.9.3/v3.9.3.apk",
+    "changelog":  "Cuaca Hidup: kesan cuaca screensaver baru yang nampak real (titis hujan atas kaca, kilat, sinar matahari, awan, kabus, bintang) ikut cuaca sebenar, dan cuaca diambil baru setiap kali TV hidup. Data cuaca tidak lagi direka.",
+    "sha256":  "c5757fe0f06e0039ba2c1560f787bc6433b240ea7d28e6405e22cd23c06a318b"
 }
