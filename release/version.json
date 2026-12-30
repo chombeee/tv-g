@@ -1,8 +1,7 @@
-
 {
-    "versionCode":  93,
-    "versionName":  "3.9.3",
-    "apkUrl":  "https://github.com/chombeee/tv-g/releases/download/v3.9.3/v3.9.3.apk",
-    "changelog":  "Cuaca Hidup: kesan cuaca screensaver baru yang nampak real (titis hujan atas kaca, kilat, sinar matahari, awan, kabus, bintang) ikut cuaca sebenar, dan cuaca diambil baru setiap kali TV hidup. Data cuaca tidak lagi direka.",
-    "sha256":  "c5757fe0f06e0039ba2c1560f787bc6433b240ea7d28e6405e22cd23c06a318b"
+  "versionCode": 94,
+  "versionName": "3.9.4",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.4/v3.9.4.apk",
+  "changelog": "Lebih lancar di Mi Box: Mod Jimat kini kena di Home (neon, blob, Now Playing, bar lagu), gerakan neon lebih sekata, kurang guna memori. Teks kecil dibesarkan dan teks contoh Inggeris di skrin Cuaca dibuang.",
+  "sha256": "71033d0395853405391ab3fa73120142457ec623f5586cb3054c56d2a9edc099"
 }
