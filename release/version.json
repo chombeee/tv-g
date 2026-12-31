@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "3.9.5",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.5/v3.9.5.apk",
-  "changelog": "Rupa baru: mesej kaca besar, gerakan sama untuk semua panel, fokus melantun, tile condong bila dipilih, wallpaper bertukar lembut, bunyi buka/tutup/ralat, kad Tiada internet, dan cuaca berkilau masa dimuat.",
-  "sha256": "c05787f80ef10bf8d38c5f3dfa43f48c2d0207616ee84a5d8a84ca1583c2e7c9"
+  "versionCode": 96,
+  "versionName": "3.9.6",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.6/v3.9.6.apk",
+  "changelog": "Lebih lancar: kerja latar dalam satu kumpulan, ikon muncul lembut dan dimuat awal, kad Apa yang baru selepas update.",
+  "sha256": "3205d711883a89a663cc0b65cf0cd72fd1ed78ddbe0a2f191813312736a17e1a"
 }
