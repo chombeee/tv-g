@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "3.9.6",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.6/v3.9.6.apk",
-  "changelog": "Lebih lancar: kerja latar dalam satu kumpulan, ikon muncul lembut dan dimuat awal, kad Apa yang baru selepas update.",
-  "sha256": "3205d711883a89a663cc0b65cf0cd72fd1ed78ddbe0a2f191813312736a17e1a"
+  "versionCode": 97,
+  "versionName": "3.9.7",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.7/v3.9.7.apk",
+  "changelog": "Cip pintar di Home (solat hampir, Jumaat, Ramadan, hujan), kaunter zikir, dan pintasan tetapan TV dalam Preferences.",
+  "sha256": "487f9e0e420602f0fa249307ad75da50138dd6eeea774fc652fc90643a6dfdf0"
 }
