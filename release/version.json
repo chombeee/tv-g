@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "3.9.8",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.8/v3.9.8.apk",
-  "changelog": "Kad Masuk waktu solat di Home, dan Semak kesihatan TV dalam Preferences > Tentang.",
-  "sha256": "e746130097fedb747b8c4442087dffc45dd3a6fbe1105accb0637b6d8c902024"
+  "versionCode": 99,
+  "versionName": "3.9.9",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v3.9.9/v3.9.9.apk",
+  "changelog": "Pulih asal satu bahagian, lihat panduan semula, dan QR laporan crash untuk telefon.",
+  "sha256": "ff5412da99332e60c7ca1c5d14ab530c69948e06afcaae90582b0eff2b9ef206"
 }
