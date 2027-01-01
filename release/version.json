@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "4.1.0",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.1.0/v4.1.0.apk",
-  "changelog": "Remote muzik dan mesej dari telefon, statistik tengok TV, Sambung tonton (tekan Play di Home), tulisan 3 saiz dan ikon garis.",
-  "sha256": "ad26bc52aae637b309cfc72f8df063dcf9c81dc1b064dce051536704a07934a9"
+  "versionCode": 105,
+  "versionName": "4.2.0",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.2.0/v4.2.0.apk",
+  "changelog": "GlassTV 4.2.0: kaca beku cembung (kad Home, Preferences, Quick Settings, pemain lagu screensaver), Suasana Cuaca baru (hujan ditiup angin, kilat dalam awan, kunang-kunang), widget Sambung tonton, ikon garis, tulisan 3 saiz, ikon folder betul, Home muncul lebih cepat.",
+  "sha256": "d8d801d872595418666ce95ebcf3aca09018aacb261b96cc4bfa40c064352e57"
 }
