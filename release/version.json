@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "4.2.0",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.2.0/v4.2.0.apk",
-  "changelog": "GlassTV 4.2.0: kaca beku cembung (kad Home, Preferences, Quick Settings, pemain lagu screensaver), Suasana Cuaca baru (hujan ditiup angin, kilat dalam awan, kunang-kunang), widget Sambung tonton, ikon garis, tulisan 3 saiz, ikon folder betul, Home muncul lebih cepat.",
-  "sha256": "d8d801d872595418666ce95ebcf3aca09018aacb261b96cc4bfa40c064352e57"
+  "versionCode": 106,
+  "versionName": "4.3.0",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.3.0/v4.3.0.apk",
+  "changelog": "GlassTV 4.3.0: kaca baru ikut mockup (kad, dock, panel), fokus kaca jernih ikut bentuk butang dengan biasan, Quick Settings kembang dari jam, Preferences kembang dari pil, widget dan dock nampak kabur di belakang panel, baris atas sama tinggi, dan Preferences > Kaca dan fokus (boleh laras dari telefon).",
+  "sha256": "a00d3c9fbf1fd23695190df82908356054f833ef0df9c059d4a5539e6c41d283"
 }
