@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "4.0.1",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.0.1/v4.0.1.apk",
-  "changelog": "Skrin Cuaca gaya kaca: latar langit, kad lut sinar, tulisan putih lembut.",
-  "sha256": "f49b87fed46a85d106bc1b6a7e8cac77fd76f9b96dddabf0f2bdeff7965c546a"
+  "versionCode": 102,
+  "versionName": "4.0.2",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.0.2/v4.0.2.apk",
+  "changelog": "Folder app: tahan OK pada app > Masukkan ke folder. OK pada folder buka senarai app.",
+  "sha256": "f2913f93d679e3743be198ba858a41dc112d7da675df4fc52a6d75c83770f14b"
 }
