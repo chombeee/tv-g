@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "4.3.0",
-  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.3.0/v4.3.0.apk",
-  "changelog": "GlassTV 4.3.0: kaca baru ikut mockup (kad, dock, panel), fokus kaca jernih ikut bentuk butang dengan biasan, Quick Settings kembang dari jam, Preferences kembang dari pil, widget dan dock nampak kabur di belakang panel, baris atas sama tinggi, dan Preferences > Kaca dan fokus (boleh laras dari telefon).",
-  "sha256": "a00d3c9fbf1fd23695190df82908356054f833ef0df9c059d4a5539e6c41d283"
+  "versionCode": 109,
+  "versionName": "4.3.3",
+  "apkUrl": "https://github.com/chombeee/tv-g/releases/download/v4.3.3/v4.3.3.apk",
+  "changelog": "GlassTV 4.3.3: kaca ikut video wallpaper secara live (bukan gambar beku), kaca pudar lembut bila wallpaper bertukar, kaca tak lagi tukar rupa sendiri lepas fokus berhenti, fokus tanpa serpihan pecah dan halaman laras kaca di telefon yang baru.",
+  "sha256": "42c7ba24197ec6b4412c5ecff2da6ad153ecfeec32c5ca654c983eb36ce6feeb"
 }
